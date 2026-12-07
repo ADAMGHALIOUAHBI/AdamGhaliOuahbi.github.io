@@ -1,6 +1,6 @@
 {
   "method": "first-party source file bytes",
-  "totalSourceBytes": 328481,
+  "totalSourceBytes": 346228,
   "languages": [
     {
       "name": "Rust",
@@ -26,16 +26,16 @@
       "starterDirectory": "starters/python",
       "fileCount": 4,
       "sourceBytes": 6368,
-      "actualPercent": 1.9,
+      "actualPercent": 1.8,
       "equalPercent": 12.5
     },
     {
       "name": "TypeScript",
       "extension": ".ts, .tsx",
       "starterDirectory": "starters/typescript",
-      "fileCount": 32,
-      "sourceBytes": 202683,
-      "actualPercent": 61.7,
+      "fileCount": 34,
+      "sourceBytes": 217985,
+      "actualPercent": 63,
       "equalPercent": 12.5
     },
     {
@@ -53,7 +53,7 @@
       "starterDirectory": "starters/sql",
       "fileCount": 5,
       "sourceBytes": 2224,
-      "actualPercent": 0.7,
+      "actualPercent": 0.6,
       "equalPercent": 12.5
     },
     {
@@ -61,8 +61,8 @@
       "extension": ".css",
       "starterDirectory": "starters/css",
       "fileCount": 7,
-      "sourceBytes": 106598,
-      "actualPercent": 32.5,
+      "sourceBytes": 109043,
+      "actualPercent": 31.5,
       "equalPercent": 12.5
     },
     {
@@ -71,7 +71,7 @@
       "starterDirectory": "starters/html",
       "fileCount": 2,
       "sourceBytes": 2121,
-      "actualPercent": 0.7,
+      "actualPercent": 0.6,
       "equalPercent": 12.5
     }
   ]
