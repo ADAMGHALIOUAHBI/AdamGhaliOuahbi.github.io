@@ -184,7 +184,7 @@ function HomePage() {
         <div className="hero-content">
           <p className="eyebrow">GAMES · CREATIVITY · LEARNING · DISCOVERY</p>
           <div className="hero-heading-row">
-            <h1>Hi, I’m <span>Ghali.</span><br /><span className="gradient-text">Let’s explore.</span></h1>
+            <h1>Hi, I’m <span>Ghali.</span> <span className="gradient-text">Let’s explore.</span></h1>
             <button
               className="hero-avatar-button"
               type="button"
