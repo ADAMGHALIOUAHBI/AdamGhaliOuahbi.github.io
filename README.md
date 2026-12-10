@@ -115,9 +115,9 @@ Push notifications need a backend and are not enabled yet.
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
 | 🦀 Rust | 12.5% | 0.9% | 1 | `.rs` | [Open](./starters/rust/README.md) |
-| 🐹 Go | 12.5% | 0.7% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐹 Go | 12.5% | 0.8% | 2 | `.go` | [Open](./starters/go/README.md) |
 | 🐍 Python | 12.5% | 1.8% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 62.3% | 34 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| 🔷 TypeScript | 12.5% | 62.2% | 34 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
 | ⚡ JavaScript | 12.5% | 0.8% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
 | 🗃️ SQL | 12.5% | 0.6% | 5 | `.sql` | [Open](./starters/sql/README.md) |
 | 🎨 CSS | 12.5% | 32.3% | 8 | `.css` | [Open](./starters/css/README.md) |
