@@ -1,6 +1,6 @@
 {
   "method": "first-party source file bytes",
-  "totalSourceBytes": 349366,
+  "totalSourceBytes": 351513,
   "languages": [
     {
       "name": "Rust",
@@ -17,7 +17,7 @@
       "starterDirectory": "starters/go",
       "fileCount": 2,
       "sourceBytes": 2599,
-      "actualPercent": 0.8,
+      "actualPercent": 0.7,
       "equalPercent": 12.5
     },
     {
@@ -34,8 +34,8 @@
       "extension": ".ts, .tsx",
       "starterDirectory": "starters/typescript",
       "fileCount": 34,
-      "sourceBytes": 216975,
-      "actualPercent": 62.1,
+      "sourceBytes": 218929,
+      "actualPercent": 62.3,
       "equalPercent": 12.5
     },
     {
@@ -61,8 +61,8 @@
       "extension": ".css",
       "starterDirectory": "starters/css",
       "fileCount": 8,
-      "sourceBytes": 113313,
-      "actualPercent": 32.4,
+      "sourceBytes": 113506,
+      "actualPercent": 32.3,
       "equalPercent": 12.5
     },
     {
