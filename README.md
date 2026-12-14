@@ -1,7 +1,7 @@
 # Ghali's World
 
 <p align="center">
-  <img src="public/assets/readme-banner.png" width="100%" alt="Ghali&apos;s World: A family-managed digital space for play, creativity, learning, and discovery." />
+  <a href="public/assets/readme-banner.png"><img src="public/assets/readme-banner.gif" width="100%" alt="Ghali&apos;s World: A family-managed digital space for play, creativity, learning, and discovery." /></a>
 </p>
 
 
