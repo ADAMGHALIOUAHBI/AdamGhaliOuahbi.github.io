@@ -123,5 +123,3 @@ Push notifications need a backend and are not enabled yet.
 | 🎨 CSS | 12.5% | 31.6% | 9 | `.css` | [Open](./starters/css/README.md) |
 | 🌐 HTML | 12.5% | 0.5% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
-
-
