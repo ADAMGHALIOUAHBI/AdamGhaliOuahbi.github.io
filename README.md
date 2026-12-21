@@ -1,10 +1,5 @@
 # Ghali's World
 
-<p align="center">
-  <a href="public/assets/readme-banner.png"><img src="public/assets/readme-banner.gif" width="100%" alt="Ghali&apos;s World: A family-managed digital space for play, creativity, learning, and discovery." /></a>
-</p>
-
-
 A family-managed digital space for play, creativity, learning, and discovery.
 The public site is designed for a young person without publishing an exact age,
 school, location, contact details, or personal social accounts.
