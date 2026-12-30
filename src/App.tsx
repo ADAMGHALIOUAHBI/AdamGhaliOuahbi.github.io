@@ -172,19 +172,6 @@ function EcoRightSidebar({
 }
 
 function HomePage() {
-  const [isAvatarOpen, setIsAvatarOpen] = useState(false);
-
-  useEffect(() => {
-    if (!isAvatarOpen) return;
-
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setIsAvatarOpen(false);
-    };
-
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isAvatarOpen]);
-
   return (
     <main id="main" className="page-main" tabIndex={-1}>
       <section className="hero-section">
@@ -192,18 +179,6 @@ function HomePage() {
           <p className="eyebrow">GAMES · CREATIVITY · LEARNING · DISCOVERY</p>
           <div className="hero-heading-row">
             <h1>Hi, I’m <span>Ghali.</span> <span className="gradient-text">Let’s explore.</span></h1>
-            <button
-              className="hero-avatar-button"
-              type="button"
-              onClick={() => setIsAvatarOpen(true)}
-              aria-label="Enlarge the illustrated avatar placeholder"
-            >
-              <img
-                className="hero-avatar"
-                src="/assets/avatar-placeholder.svg"
-                alt="Generic illustrated avatar placeholder"
-              />
-            </button>
           </div>
           <p className="hero-subtitle">A family-managed space for games, creative ideas, learning projects, and new discoveries.</p>
           <div className="hero-actions standardized-actions">
@@ -219,28 +194,6 @@ function HomePage() {
       <ContributionWeekEmbed
         site="adamghaliouahbi"
       />
-      {isAvatarOpen && (
-        <div
-          className="avatar-lightbox"
-          role="presentation"
-          onClick={(event) => {
-            if (event.target === event.currentTarget) setIsAvatarOpen(false);
-          }}
-        >
-          <div className="avatar-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Illustrated avatar placeholder">
-            <button
-              className="avatar-lightbox-close"
-              type="button"
-              onClick={() => setIsAvatarOpen(false)}
-              aria-label="Close enlarged photo"
-              autoFocus
-            >
-              <X size={24} />
-            </button>
-            <img src="/assets/avatar-placeholder.svg" alt="Generic illustrated avatar placeholder" />
-          </div>
-        </div>
-      )}
 
       <section className="content-section intro-section" id="ecosystem">
         <div className="section-heading"><span className="eyebrow">START HERE</span><h2>Curiosity starts every adventure.</h2><p>Try a new idea, build something small, learn how it works, and keep the details private.</p></div>
