@@ -7,6 +7,7 @@ school, location, contact details, or personal social accounts.
 ## Project architecture
 
 
+
 ```text
 index.html                         Vite entry point
 about.html                         About and privacy page
